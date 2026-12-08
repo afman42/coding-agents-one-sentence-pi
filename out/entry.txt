@@ -1,1 +1,0 @@
-Before calling any API, grep this repo or the installed package for its exact signature; if you can't find it, it doesn't exist, no matter how sure you feel—use what's there.
